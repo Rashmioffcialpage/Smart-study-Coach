@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Study Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        /* Brand Palette */
+        --color-peach: #FFA77F;       /* Study Peach */
+        --color-coral: #FF6F61;       /* Knowledge Coral */
+        --color-ocean: #003C5A;       /* Deep Ocean Blue */
+        
+        /* Secondary / Backgrounds */
+        --color-sand: #F5E9DE;        /* Soft Sand (Main Bg) */
+        --color-sky: #76C7FF;         /* Sky Blue */
+        --color-cloud: #EDEDED;       /* Cloud Gray */
+        
+        /* Functional */
+        --color-success: #4CAF50;
+        --color-warning: #FFC107;
+        --color-error: #F44336;
+      }
+      
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--color-sand);
+        color: var(--color-ocean);
+      }
+      
+      code, pre, .font-mono {
+        font-family: 'JetBrains Mono', monospace;
+      }
+
+      /* Custom Scrollbar for Light Theme */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: rgba(0, 60, 90, 0.05); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #D1C4B5; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #FFA77F; 
+      }
+
+      /* Glassmorphism for Light Theme */
+      .glass-card {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        box-shadow: 0 4px 20px rgba(0, 60, 90, 0.05);
+      }
+      
+      .peach-gradient {
+        background: linear-gradient(135deg, #FFA77F 0%, #FF6F61 100%);
+      }
+
+      .animate-fade-in {
+        animation: fadeIn 0.4s ease-out;
+      }
+      
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      @keyframes slideInLeft {
+        from { opacity: 0; transform: translateX(-20px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+      
+      .animate-slide-in-left {
+        animation: slideInLeft 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        opacity: 0; /* Start hidden for animation */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "d3": "https://aistudiocdn.com/d3@^7.9.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "Smart Study Coach",
+  "description": "An AI-powered study companion that transforms notes, images, and audio into summaries, quizzes, and mind maps, featuring a dedicated STEM tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
